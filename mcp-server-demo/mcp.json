@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "simple-mcp": {
+      "command": "python",
+      "args": ["C:/Users/VT081/Documents/poc/server.py"]
+    }
+  }
+}
